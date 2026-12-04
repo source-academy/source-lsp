@@ -230,14 +230,6 @@ export function mapDeclarationSymbolToDocumentSymbol(declaration: DeclarationSym
   });
 }
 
-// Helper function to find which range ends later
-export function findLastRange(r1: Range, r2: Range): Range {
-  if (r1.end.line > r2.end.line) return r1;
-  if (r1.end.line < r2.end.line) return r2;
-  if (r1.end.character < r2.end.character) return r2;
-  return r1;
-}
-
 export function before(first: es.Position, second: es.Position) {
   return first.line < second.line || (first.line === second.line && first.column <= second.column)
 }
