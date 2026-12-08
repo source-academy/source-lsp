@@ -2,6 +2,9 @@
 
 A LSP server for [source](https://github.com/source-academy/js-slang)
 
+Building needs Node 24 (the version in `.node-version`; see the [Node.js version](https://github.com/source-academy/documentation/blob/main/app/developer/node-version.md) page).
+The language server itself runs in the Node that VS Code brings, so its `@types/node` follows the oldest VS Code that `engines.vscode` allows (VS Code 1.93 runs Node 20), not Node 24.
+
 ## Use
 
 The code for the lsp is in `/server` but code for testing the lsp is provided in `/client`. If you want to use this lsp in your own VSCode extension, download the
