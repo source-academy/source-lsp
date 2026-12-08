@@ -5,6 +5,7 @@
   "version": "0.1.11",
   "main": "./client/out/extension",
   "engines": {
+    "node": ">=24",
     "vscode": "^1.93.0"
   },
   "categories": [
