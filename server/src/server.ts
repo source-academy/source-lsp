@@ -130,7 +130,7 @@ async function validateTextDocument(document: TextDocument): Promise<void> {
   connection.sendDiagnostics({ uri: document.uri, diagnostics: getAST(document.uri).getDiagnostics() });
 }
 
-// TODO: handle file deletion and creation
+// TODO(#48): handle file deletion and creation.
 connection.onDidChangeWatchedFiles(_change => {
   // Monitored files have change in VS Code
   connection.console.log('We received a file change event');
