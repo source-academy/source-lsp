@@ -67,8 +67,7 @@
   },
   "dependencies": {
     "jsdom": "^26.0.0",
-    "turndown": "^7.2.0",
-    "vscode-languageserver": "^9.0.1"
+    "turndown": "^7.2.0"
   },
   "scripts": {
     "vscode:prepublish": "npm run build",
@@ -80,14 +79,11 @@
     "docs": "node ./server/src/docs/build_docs.mjs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.13.0",
-    "@stylistic/eslint-plugin": "^2.9.0",
     "@types/mocha": "^10.0.6",
     "@types/node": "^24",
     "esbuild": "^0.28.1",
     "eslint": "^9.13.0",
     "mocha": "^11.1.0",
-    "typescript": "^5.7.2",
-    "typescript-eslint": "^8.16.0"
+    "typescript": "^5.7.2"
   }
 }
