@@ -5,7 +5,7 @@ Documentation: <https://docs.sourceacademy.org>.
 A LSP server for [source](https://github.com/source-academy/js-slang)
 
 Building needs Node 24 (the version in `.node-version`; see the [Node.js version](https://docs.sourceacademy.org/developer/node-version) page).
-The language server itself runs in the Node that VS Code brings, so its `@types/node` follows the oldest VS Code that `engines.vscode` allows (VS Code 1.93 runs Node 20), not Node 24.
+The language server itself runs in the Node that VS Code brings, so its `@types/node` follows the oldest VS Code that `engines.vscode` allows. VS Code 1.123 is the first release with Node 24 (Electron 42), so `engines.vscode` is `^1.123.0` and `@types/node` is 24, the same as the build. Raising the Node types again means raising `engines.vscode` first.
 
 ## Use
 
