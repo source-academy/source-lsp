@@ -8,7 +8,7 @@ Use the scripts in `package.json` (npm; there are three `package.json`: the root
 * Test: `npm test` (Mocha over `dist/tests`, so build first; 49 tests pass).
 * Lint: `npm run lint` does not run today (ESLint 9 finds no configuration file), so there is no lint check. CI (`release.yaml`) only builds and publishes a release; it does not run the tests.
 * `npm run docs` regenerates `server/src/docs/modules.json` from the published module documentation (`server/src/docs/build_docs.mjs`; it needs the network).
-* The server runs in the Node of VS Code, so its `@types/node` follows `engines.vscode`, not Node 24.
+* The server runs in the Node of VS Code, so its `@types/node` follows `engines.vscode` (`^1.123.0`, the first VS Code with Node 24). Raise `engines.vscode` before raising the Node types.
 
 ## Comments
 
