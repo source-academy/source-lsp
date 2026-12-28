@@ -26,7 +26,6 @@ import { sourceLocToRange } from './utils';
 import { AST } from './ast';
 import { Chapter, Context } from './types';
 
-
 // Create a connection for the server, using Node's IPC as a transport.
 // Also include all preview / proposed LSP features.
 let connection = createConnection(ProposedFeatures.all);
@@ -104,18 +103,6 @@ connection.onInitialized(() => {
   }
 });
 
-// // Custom request to set the language version
-// connection.onRequest("setLanguageVersion", (params: { version: string }) => {
-//   if (Object.keys(chapter_names).includes(params.version)) {
-//     context = { chapter: chapter_names[params.version as keyof typeof chapter_names] }
-//     astCache.clear();
-//     documents.all().forEach(validateTextDocument);
-//     return { success: true };
-//   }
-//   else return { success: false };
-// });
-
-// The content of a text document has changed. This event is emitted
 // when the text document first opened or when its content has changed.
 let timeout: NodeJS.Timeout | undefined = undefined;
 documents.onDidChangeContent(change => {
@@ -157,8 +144,6 @@ connection.onCompletionResolve((item: CompletionItem): CompletionItem => {
   return item;
 }
 );
-
-
 
 // This handler provides the declaration location of the name at the location provided
 connection.onDeclaration(async (params) => {
