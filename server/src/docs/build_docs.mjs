@@ -127,7 +127,7 @@ console.log('Finished processing built in autocomplete documentation')
 
 console.log('Building modules autocomplete documentation')
 
-const MODULE_LIST_URL = "https://raw.githubusercontent.com/source-academy/modules/refs/heads/master/modules.json";
+const MODULE_LIST_URL = "https://source-academy.github.io/modules/modules.json";
 const MODULE_DOCS_URL = "https://source-academy.github.io/modules/jsons";
 const OUTFILE = "modules.json";
 
